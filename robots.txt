@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://gayfolkplanet-escena.onrender.com/sitemap.xml
